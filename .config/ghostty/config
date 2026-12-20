@@ -4,11 +4,8 @@ macos-icon = custom
 # Set macOS icon.
 macos-custom-icon = ~/.config/ghostty/ghostty.icns
 
-# Set terminal height.
-window-height = 128
-
-# Set terminal width.
-window-width = 256
+# Maximize terminal window.
+maximize = true
 
 # Set terminal padding.
 window-padding-x = 8
