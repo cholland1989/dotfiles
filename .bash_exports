@@ -60,6 +60,9 @@ export BASH_HOME="${BASH_HOME:-${HOME}}"
 # Set default path for Go.
 export GOPATH="${GOPATH:-${HOME}/.go}"
 
+# Set target AMD64 architecture.
+export GOAMD64="v4"
+
 # Set target ARM64 architecture.
 export GOARM64="v9.2,lse,crypto"
 
