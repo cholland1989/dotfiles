@@ -16,6 +16,9 @@
   "model": "opus",
   "disableRemoteControl": true,
   "disableWorkflows": true,
+  "enabledPlugins": {
+    "gopls-lsp@claude-plugins-official": true
+  },
   "outputStyle": "Concise",
   "viewMode": "focus",
   "feedbackSurveyRate": 0,
