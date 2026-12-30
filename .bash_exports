@@ -60,6 +60,9 @@ export BASH_HOME="${BASH_HOME:-${HOME}}"
 # Set default path for Go.
 export GOPATH="${GOPATH:-${HOME}/.go}"
 
+# Set target ARM64 architecture.
+export GOARM64="v9.2,lse,crypto"
+
 # Update system path.
 export PATH="${GOPATH}/bin:${HOME}/.cargo/bin:${HOME}/.local/bin:${HOME}/.venv/bin:${PATH}"
 
